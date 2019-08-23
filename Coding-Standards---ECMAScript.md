@@ -22,7 +22,7 @@ The easiest way to use Prettier is to [integrate it into your editor](https://pr
 
 If you prefer to operate only [through the CLI](https://prettier.io/docs/en/cli.html) Prettier operates as a powerful tool that you can script with fairly fine grained control.
 
-While it can be configured with a git pre-commit hook this can become messy due to the way that hooks pseudo-live outside of git and can become maintenance targets. Also, due to our unique infrastructure it would require a fair amount of customization.
+While it can be configured with a git pre-commit hook this can become messy due to the way that hooks pseudo-live outside of git and can become maintenance targets. Also, due to our unique infrastructure, it would require a fair amount of customization.
 
 We use the default Prettier configuration with no option flags.
 
