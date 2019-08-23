@@ -20,7 +20,7 @@ Because RStudio isn't currently written primarily in JavaScript with a JS-centri
 
 The easiest way to use Prettier is to [integrate it into your editor](https://prettier.io/docs/en/editors.html). Most popular editors are supported. Ensure that you explicitly install the Prettier version listed in the `package.json` file in the base RStudio path (this may be updated but it requires team wide sign-off and effort). With the plugin editor integration you can format on save and fire and forget. Note that there may be some files that you may not want Prettier to format, for this case most plugins support disabling auto-format with a quick toggle.
 
-If you prefer to operate only [through the CLI](https://prettier.io/docs/en/cli.html) it is a powerful tool that you can script it with fairly fine grained control.
+If you prefer to operate only [through the CLI](https://prettier.io/docs/en/cli.html) it is a powerful tool that you can script with fairly fine grained control.
 
 While it can be configured with a git pre-commit hook this can become messy due to the way that hooks pseudo-live outside of git and can become maintenance targets. Also, due to our unique infrastructure it would require a fair amount of customization.
 
