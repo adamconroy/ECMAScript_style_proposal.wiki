@@ -2,7 +2,7 @@
 
 Due to the highly collaborative nature of working in open source in the JavaScript community it is best to be consistent and conform to the most common standards. The most comprehensive JavaScript coding standard that is often referenced by some of the larger open source projects out there is the [Google JavaScript Style Guide](https://google.github.io/styleguide/jsguide.html).
 
-It is recommended to read the Google Style Guide to get an understanding of most of the things that can be opinionated-ly styled in JavaScript and have a strong basis for understanding what our JavaScript should look like. This will be very helpful in quickly reading and understanding the code that is checked in as well as allowing the programmer to more easily write code that is consistent with the code that they are integrating with. However, we do not rely on the programmer to check in properly styled code.
+It is recommended to read the Google Style Guide to get an understanding of most of the things that can be opinionated-ly styled in JavaScript and have a strong basis for understanding what our JavaScript should look like. This will be very helpful in quickly reading and understanding the code that is checked in as well as allowing the programmer to more easily write code that is consistent with the code that they are integrating with. However, we do not rely solely on the programmer to type properly styled code.
 
 For that, we have:
 
